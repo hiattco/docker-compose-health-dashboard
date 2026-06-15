@@ -28,7 +28,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-dev = ["pytest>=8.0.0"]
+dev = ["pytest>=9.1.0"]
 
 [project.scripts]
 compose-health = "compose_health.cli:app"
